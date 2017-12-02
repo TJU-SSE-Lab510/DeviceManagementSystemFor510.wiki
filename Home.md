@@ -1,2 +1,4 @@
-Welcome to the DeviceManagerSystemFor510 wiki!
-本文档主要提供接口说明
+## 本文档主要提供接口说明:
+### BaseUrl:100.64.208.218:82/labsystem/
+
+### 错误码说明
