@@ -1,5 +1,5 @@
 ## 本文档主要提供接口说明:
-### BaseUrl:100.64.208.218:82/labsystem/
+### BaseUrl:100.64.208.218:8080/labsystem/
 
 ### 错误码说明
  | errCode | errMsg |
